@@ -6,4 +6,4 @@ Compare grayscale contrast before and after global histogram equalization.
 
 ## Running the notebook
 
-Run the cells in order in a fresh Python runtime. Replace the local Windows image paths in the OpenCV loading cells with paths to your grayscale samples. Compare the histograms for low- and high-contrast inputs.
+Run the cells in order in Colab. Each example generates a sample when its input is absent. To compare your own images, upload `low_contrast.jpg` and `high_contrast.jpg`. The two cells save separate histogram plots and equalized images.
